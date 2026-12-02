@@ -8,7 +8,15 @@ import Footer from '@/components/footer/Footer';
 import { SiPostgresql, SiTypescript } from 'react-icons/si';
 
 const projects = [
-    {
+  {
+    src: "/azimut.png",
+    title: "Azimut 360",
+    description: "Plataforma web integral para un estudio de agrimensura que permite a los clientes consultar servicios y enviar solicitudes con aviso automático por correo, mientras que el estudio gestiona consultas con contacto directo por WhatsApp y modera testimonios desde un panel privado. Desarrollada con React, Vite, Supabase y EmailJS, utilizando Tailwind CSS para una interfaz ágil y adaptada a distintas pantallas.",
+    technologies: [FaReact, RiTailwindCssFill, RiSupabaseFill],
+    githubUrl: "https://github.com/BrianMarchese/Azimut-360",
+    liveUrl: "https://azimut-360.vercel.app/",
+  },
+  {
     src: "/menu-click.png",
     title: "Menú Click",
     description: "Plataforma de menú digital y pedidos online en tiempo real para local de comida. Permite a los usuarios armar su combo y enviar la comanda por WhatsApp, mientras que el local gestiona el stock e imprime los tickets desde un panel privado. Desarrollada con Next.js, TypeScript y Supabase, utilizando Tailwind CSS para una interfaz moderna, ágil y adaptada a celulares.",
@@ -48,14 +56,14 @@ const projects = [
     githubUrl: "https://github.com/BrianMarchese/Transporte-Brian",
     liveUrl: "https://transporte-brian.vercel.app/",
   },
-  {
+/*   {
     src: "/la-barricaa.png",
     title: "La barrica",
     description: "Sitio web de venta de bebidas alcohólicas realizado en React, estilizado con Bootstrap y base de datos con stock controlado en Firebase para tener control de stock en tiempo real.",
     technologies: [FaReact, FaBootstrap, IoLogoFirebase],
     githubUrl: "https://github.com/BrianMarchese/ProyectoFinal-Marchese",
     liveUrl: "https://github.com/BrianMarchese/ProyectoFinal-Marchese/blob/master/NavegacionEntregaFinal.gif",
-  },
+  }, */
   {
     src: "/cheerss.png",
     title: "Cheer´s",
