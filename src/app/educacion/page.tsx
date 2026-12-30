@@ -6,6 +6,10 @@ import React from 'react'
 
 const images = [
   {
+    src: "/titulo-final.png",
+    alt: "certificado final Teclab",
+  },
+  {
     src: "/titulo-intermedio.png",
     alt: "certificado intermedio Teclab",
     /* className: "lg:h-[350px]" */

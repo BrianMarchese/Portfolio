@@ -7,7 +7,7 @@ interface EducationItem {
 
 const educationData: EducationItem[] = [
   {
-    fecha: "2025 - Actualidad",
+    fecha: "2024 - 2026",
     titulo: "Tecnicatura Superior en Programación",
     institucion: "Teclab",
     descripcion: "Formación orientada al desarrollo de software seguro y moderno con distintas metodologías y tecnologías."
